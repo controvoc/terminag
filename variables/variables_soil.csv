@@ -110,6 +110,8 @@ soil_penetration_resistance,numeric,kPa,,no,0,10000,soil mechanical resistance t
 soil_temp,numeric,deg C,,no,-30,40,soil temperature,,
 wavenumber,numeric,cm-1,,no,400,8000,mid-infrared wavenumber,for use in long format,
 absorbance,numeric,,,no,0,5,mid-infrared absorbance,for use in long format,
+wavelength,numeric,nm,,no,200,25000,spectral wavelength,for use in long format,
+reflectance,numeric,,,no,0,1,spectral reflectance,for use in long format,
 TBI_k,numeric,,,no,0,,tea bag index decomposition rate,doi:10.1111/2041-210X.12097,
 TBI_S,numeric,,,no,0,,tea bag index litter stabilizaton factor,doi:10.1111/2041-210X.12097,
 soil_sample_date,date,,,no,,,"Soil sampling date in ""yyyy-mm-dd"", ""yyyy-mm"", or ""yyyy"" format",,
