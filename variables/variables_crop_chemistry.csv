@@ -73,7 +73,7 @@ tuber_Mn,numeric,mg/g,,no,0.0005,2,,manganese content in tuber (dry weight basis
 tuber_B,numeric,mg/g,,no,0.0002,0.5,,boron content in tuber (dry weight basis),
 tuber_Al,numeric,mg/g,,no,0,5,,aluminium content in tuber (dry weight basis),
 tuber_Na,numeric,mg/g,,no,0,20,,sodium content in tuber (dry weight basis),
-tuber_Mo,numeric,mg/g,,no,0.00005,0.1,,molybdenum content in tuber (dry weight basis),
+tuber_Mo,numeric,mg/g,,no,0,0.1,,molybdenum content in tuber (dry weight basis),
 tuber_Cd,numeric,mg/g,,no,0,0.5,,cadmium content in tuber (dry weight basis),
 tuber_Co,numeric,mg/g,,no,0,0.5,,cobalt content in tuber (dry weight basis),
 tuber_Ni,numeric,mg/g,,no,0,0.5,,nickel content in tuber (dry weight basis),
