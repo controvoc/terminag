@@ -6,6 +6,7 @@ adm2,character,,,no,,,Second level administrative subdivision,follow GADM,ENVO_0
 adm3,character,,,no,,,Third level administrative subdivision,follow GADM,ENVO_00000007
 adm4,character,,,no,,,Fourth level administrative subdivision,follow GADM,ENVO_00000008
 adm5,character,,,no,,,Fifth level administrative subdivision,follow GADM,
+region,character,,,no,,,Name of a geographic region that is not a formal administrative subdivision,,
 location,character,,,no,,,"Name of the location where the location was made. E.g., a place name or locality description.",,ENVO_00000114
 site,character,,,no,,,Name of the sub-location where the observation was made,,
 locality,character,,,no,,,locality description,,
