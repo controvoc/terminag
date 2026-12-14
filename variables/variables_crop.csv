@@ -71,7 +71,8 @@ tuber_density_marketable,numeric,tubers/ha,,no,0,,Number of marketable tubers pe
 vine_density,numeric,vines/ha,,no,0,,Number of vines per ha,,
 stake_orientation,character,,,no,,,Orientation of (cassava) stake at planting,,
 cob_density,numeric,cobs/ha,,no,500,5000000,Number of cobs (maize) per ha,,
-head_density,numeric,spikes/ha,,no,500,10000000,Number of spikes / panciles / heads per ha,,
+ears_plant,numeric,ears/plant,,no,0,10,Number of ears (maize) per plant,,
+head_density,numeric,heads/ha,,no,500,10000000,Number of spikes / panicles / heads per ha,,
 pod_density,numeric,pods/ha,,no,500,10000000,Number of pods per ha,,
 grains_per_spike,numeric,grains/spike,,no,0,,Number of grains per spike,,
 rain,numeric,mm,,no,0,3000,Total rainfall between planting and harvest,,ENVO_01000830
