@@ -94,9 +94,10 @@ jobs:
 
       - name: Build checker vocabulary
         env:
-          # Use the checked-out carobiner as the source of truth for which
-          # variables are required (see docs/_build/vocab.py).
+          # Use the checked-out carobiner as the source of truth for required
+          # variables and carob-specific metadata columns (see docs/_build/vocab.py).
           CAROBINER_REQUIRED_VARIABLES: ${{ github.workspace }}/carobiner/inst/terms/required_variables.csv
+          CAROBINER_CAROB_METADATA: ${{ github.workspace }}/carobiner/inst/terms/carob-metadata.csv
         run: |
           set -euo pipefail
           cd terminag

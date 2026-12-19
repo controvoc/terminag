@@ -18,12 +18,17 @@ import urllib.request
 
 META_GROUPS = frozenset({"metadata", "carob-metadata"})
 
-# Which variables are "required" (and which may not contain NA) is deliberately
-# not part of the vocabulary; it lives in carobiner. The in-browser checker must
-# use the same source of truth as `carobiner::check_terms`, so we pull it in here.
+# Which variables are "required" (and which may not contain NA) and the
+# Carob-specific metadata columns are deliberately not part of the vocabulary;
+# they live in carobiner. The in-browser checker must use the same source of
+# truth as `carobiner::check_terms`, so we pull them in here.
 REQUIRED_VARIABLES_URL = (
 	"https://raw.githubusercontent.com/carob-data/carobiner/master/"
 	"inst/terms/required_variables.csv"
+)
+CAROB_METADATA_URL = (
+	"https://raw.githubusercontent.com/carob-data/carobiner/master/"
+	"inst/terms/carob-metadata.csv"
 )
 
 
@@ -158,9 +163,9 @@ def _read_required_rows(text: str) -> list[dict]:
 	return out
 
 
-def _required_local_paths(site: str) -> list[str]:
-	rel = os.path.join("inst", "terms", "required_variables.csv")
-	env = os.environ.get("CAROBINER_REQUIRED_VARIABLES")
+def _carobiner_local_paths(site: str, filename: str, env_var: str) -> list[str]:
+	rel = os.path.join("inst", "terms", filename)
+	env = os.environ.get(env_var)
 	roots = [
 		os.getcwd(),
 		os.path.join(os.getcwd(), ".."),
@@ -185,36 +190,81 @@ def _required_local_paths(site: str) -> list[str]:
 	return uniq
 
 
+def _load_carobiner_csv_text(site: str, filename: str, env_var: str, url: str) -> tuple[str, str]:
+	for path in _carobiner_local_paths(site, filename, env_var):
+		if os.path.isfile(path):
+			with open(path, encoding="utf-8-sig") as f:
+				text = f.read()
+			if text.strip():
+				return text, path
+	try:
+		with urllib.request.urlopen(url, timeout=30) as resp:
+			text = resp.read().decode("utf-8-sig")
+		if text.strip():
+			return text, url
+	except Exception as exc:  # noqa: BLE001 - report and fail below
+		raise SystemExit(
+			f"vocab: could not read {filename} locally or from {url}: {exc}"
+		)
+	raise SystemExit(f"vocab: {filename} was empty")
+
+
 def _load_required(site: str) -> list[dict]:
 	"""Load carobiner's `required_variables.csv`.
 
 	Prefer a local carobiner checkout (env var or sibling directory); otherwise
 	fetch it from the carobiner repository over HTTP.
 	"""
-	for path in _required_local_paths(site):
-		if os.path.isfile(path):
-			with open(path, encoding="utf-8") as f:
-				rows = _read_required_rows(f.read())
-			if rows:
-				print(f"vocab: loaded required variables from {path}")
-				return rows
-	try:
-		with urllib.request.urlopen(REQUIRED_VARIABLES_URL, timeout=30) as resp:
-			text = resp.read().decode("utf-8")
-		rows = _read_required_rows(text)
-		if rows:
-			print(f"vocab: loaded required variables from {REQUIRED_VARIABLES_URL}")
-			return rows
-	except Exception as exc:  # noqa: BLE001 - report and fail below
-		raise SystemExit(
-			f"vocab: could not read required variables locally or from "
-			f"{REQUIRED_VARIABLES_URL}: {exc}"
-		)
-	raise SystemExit("vocab: required_variables.csv was empty")
+	text, src = _load_carobiner_csv_text(
+		site, "required_variables.csv", "CAROBINER_REQUIRED_VARIABLES", REQUIRED_VARIABLES_URL
+	)
+	rows = _read_required_rows(text)
+	if not rows:
+		raise SystemExit("vocab: required_variables.csv was empty")
+	print(f"vocab: loaded required variables from {src}")
+	return rows
+
+
+def _load_carob_metadata(site: str) -> list[dict]:
+	"""Load carobiner's `carob-metadata.csv` as `carob-metadata` group variables."""
+	text, src = _load_carobiner_csv_text(
+		site, "carob-metadata.csv", "CAROBINER_CAROB_METADATA", CAROB_METADATA_URL
+	)
+	reader = csv.DictReader(io.StringIO(text))
+	if reader.fieldnames is None:
+		raise SystemExit("vocab: carob-metadata.csv had no header")
+	out: list[dict] = []
+	for row in reader:
+		row = {(k.lstrip("\ufeff") if k else k): (v or "") for k, v in row.items()}
+		name = (row.get("name") or "").strip()
+		if not name:
+			continue
+		out.append({
+			"name": name,
+			"group": "carob-metadata",
+			"type": (row.get("type") or "").strip(),
+			"required": (row.get("required") or "").strip(),
+			"vocabulary": (row.get("vocabulary") or "").strip(),
+			"multiple_allowed": (row.get("multiple_allowed") or "").strip(),
+			"valid_min": (row.get("valid_min") or "").strip(),
+			"valid_max": (row.get("valid_max") or "").strip(),
+			"NAok": (row.get("NAok") or "").strip(),
+			"description": (row.get("description") or "").strip(),
+			"unit": (row.get("unit") or "").strip(),
+		})
+	if not out:
+		raise SystemExit("vocab: carob-metadata.csv was empty")
+	print(f"vocab: loaded {len(out)} carob-metadata variables from {src}")
+	return out
 
 
 def build_vocab(site: str) -> dict:
 	variables = _load_variables(site)
+	existing = {v["name"] for v in variables}
+	for v in _load_carob_metadata(site):
+		if v["name"] not in existing:
+			variables.append(v)
+			existing.add(v["name"])
 	return {
 		"variables": variables,
 		"values": _load_values(site),
