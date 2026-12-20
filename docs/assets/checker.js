@@ -763,16 +763,20 @@
 		}
 		if (type !== "treatment" || !records) return;
 		const recCols = records.columns;
+		const miss = [];
 		for (const v of treat) {
 			if (!recCols.includes(v)) continue;
 			const vals = colValues(records, v);
 			if (vals.some(isMissing)) {
-				push(issues, "metadata", `missing values in treatment variable ${v}`);
+				miss.push(v);
 			}
 			const u = uniqueNonMissing(vals);
 			if (u.length < 2) {
 				push(issues, "metadata", `no variation in treatment variable ${v}`);
 			}
+		}
+		if (miss.length) {
+			push(issues, "metadata", `missing values in treatment variable ${miss.join(", ")}`);
 		}
 	}
 

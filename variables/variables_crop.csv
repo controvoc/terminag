@@ -16,6 +16,7 @@ intercropped,logical,,,no,,,is the crop intercropped,,
 intercrops,character,,crop,yes,,,Other crop grown together with the main crop,,
 intercrop_type,character,,intercrop,yes,,,"Type of intercropping (e.g. mixed, strip)",,
 intercrop_fraction,numeric,,,no,,,Fraction of this crop in the intercropping,,
+intercrop_density,numeric,plants/ha,,no,0,3100000,Number of intercrop plants per ha,,
 previous_crop,character,,crop,yes,,,Crop grown on this plot in the prior season,,AGRO_00000592
 crop_rotation,character,,crop,yes,,,Crops grown in rotation on this plot,,
 cover_crop,character,,crop,yes,,,Crops grown as cover crop on this plot,,
@@ -101,6 +102,8 @@ rAUDPC,numeric,,,no,0,1,Area under the disease progress curve divided by the non
 sAUDPC,numeric,,,no,0,1,Area under the disease progress curve divided by the number of days between the first and last observation,,
 root_infection,numeric,%,,no,0,100,Roots that are disease infected,,
 root_AMF,numeric,%,,no,0,100,Root colonization by arbuscular micorrhizal fungi,,
+root_AMF_arbuscules,numeric,%,,no,0,100,Root colonization by arbuscular mycorrhizal fungal arbuscules,,
+root_AMF_vesicles,numeric,%,,no,0,100,Root colonization by arbuscular mycorrhizal fungal vesicles,,
 nodule_weight,numeric,kg/ha,,no,0,,Fresh weight or root nodules,,TO_0000899
 nodule_plant,numeric,,,no,0,,Number of root nodules per plant,,
 germination_rate,numeric,%,,no,0,100,,,
