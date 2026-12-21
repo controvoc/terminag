@@ -15,6 +15,7 @@ leaf_B,numeric,mg/g,,no,0.0005,1,boron content in leaf,,
 leaf_Al,numeric,mg/g,,no,0,10,aluminium content in leaf,,
 leaf_Na,numeric,mg/g,,no,0,50,sodium content in leaf,,
 leaf_Mo,numeric,mg/g,,no,0,0.1,molybdenum content in leaf,,
+leaf_C,numeric,mg/g,,no,150,650,carbon content in leaf,,
 grain_N,numeric,mg/g,,no,3,100,nitrogen content in grain,,TO_0003068
 grain_K,numeric,mg/g,,no,0.5,60,potassium content in grain,,TO_0003056
 grain_P,numeric,mg/g,,no,0.3,15,phosphorous content in grain,,TO_0003082
@@ -63,6 +64,7 @@ root_P,numeric,mg/g,,no,0.05,15,,phosphorus content in root (dry weight basis),
 root_K,numeric,mg/g,,no,0.1,80,,,
 root_Na,numeric,mg/g,,no,0,30,,,
 root_HCN,numeric,mg/g,,no,0,5,,,
+root_C,numeric,mg/g,,no,150,650,carbon content in root,,
 stem_P,numeric,mg/g,,no,0.05,15,phosphorus content in stem,,
 tuber_N,numeric,mg/g,,no,0.5,60,,nitrogen content in tuber (dry weight basis),
 tuber_P,numeric,mg/g,,no,0.05,15,,phosphorus content in tuber (dry weight basis),
