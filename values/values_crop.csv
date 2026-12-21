@@ -77,6 +77,7 @@ catjang,Vigna unguiculata subsp. cylindrica,,yes,seed,pulses,,,catjang,c_1389
 cauliflower,Brassica oleracea,,yes,,vegetables,,,cauliflowers,c_1394
 celeriac,Apium graveolens var. rapaceum,celery root,yes,,vegetables,,,celeriac,c_1411
 celery,Apium graveolens,,yes,stems; leaves; seed,vegetables,,,celery,c_1412
+centrosema,Centrosema spp.,butterfly pea; butterfly peas,yes,above_ground,fodder_crops; green_manures,,,,
 cereal,spp,,no,seed,cereals,,,,
 chard,Beta vulgaris,,yes,leaves,vegetables,,,,
 chayote,Sicyos edulis,,yes,fruit,vegetables,,,,
@@ -148,6 +149,7 @@ forage legume,spp,,no,forage,fodder_crops,,,,
 foxtail amaranth,Amaranthus caudatus,,yes,seed; leaves,pseudocereals; vegetables,,,,
 foxtail millet,Setaria italica,,yes,grain,cereals,,,,
 fruit,,,no,,,,,,
+gamba grass,Andropogon gayanus,,yes,above_ground,fodder_crops,,,,
 garlic,Allium sativum,,yes,tuber,vegetables,,,garlic,c_11091
 gesho,Rhamnus prinoides,,yes,leaves,spices,,,,
 ginger,Zingiber officinale,,yes,tuber,spices,,,ginger,c_11157
@@ -246,6 +248,7 @@ napa shak,Malva verticillata,,yes,leaves,vegetables,,,,
 napier grass,Cenchrus purpureus,Pennisetum purpureum,yes,above_ground,fodder_crops,,,,
 narrow leafed lupin,Lupinus angustifolius,,yes,,,,,,
 nectarine,Prunus persica,,yes,fruit,fruits,,,nectarines,c_5100
+neustanthus,Neustanthus phaseoloides,tropical kudzu; puero; Pueraria phaseoloides,yes,above_ground,fodder_crops; green_manures,,,,
 niger,Guizotia abyssinica,sunflecks,yes,seed,oil_seeds,,,,
 none,,fallow,yes,,other,,,,
 nopal,Opuntia ficus-indica,prickly pear,yes,,,,,,
@@ -285,6 +288,7 @@ persimmon,Diospyros kaki,,yes,fruit,,,,,
 phacelia,Phacelia tanacetifolia,,yes,above_ground,green_manures,,,,
 pigeon pea,Cajanus cajan,,yes,seed,pulses,,12000,pigeon peas,c_13356
 pineapple,Ananas comosus,,yes,fruit,fruits,,,pineapples,c_13394
+pinto peanut,Arachis pintoi,forage peanut,yes,above_ground,fodder_crops; green_manures,,,,
 pistachio,Pistacia vera,,yes,seed,nuts,,,pistachios,c_13413
 plantain,Musa sp.,,yes,,vegetables,,,plantains,c_5989
 plum,Prunus insititia,,yes,fruit,fruits,,,plums,c_6028
