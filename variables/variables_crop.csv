@@ -11,7 +11,7 @@ treatment,character,,,no,,,"Description of the treatment, if any. Can be a code 
 rep,integer,,,no,,,"Replication number (1, 2, 3, ...) For this specific observation",,AGRO_00000318
 plot_row,integer,,,no,,,relative position in experiment,,
 plot_columns,integer,,,no,,,relative position in experiment,,
-crop,character,,crop,no,,,Crop name(s),,AGRO_00000325
+crop,character,,crop,yes,,,"Crop name(s); multiple crops are only allowed when grown in mixture (harvested/measured together as one crop)",,AGRO_00000325
 intercropped,logical,,,no,,,is the crop intercropped,,
 intercrops,character,,crop,yes,,,Other crop grown together with the main crop,,
 intercrop_type,character,,intercrop,yes,,,"Type of intercropping (e.g. mixed, strip)",,
