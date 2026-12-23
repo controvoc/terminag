@@ -1,9 +1,13 @@
 name,sciname,altname,is_preferred,harvested,group,fresh_moisture,max_yield,FAO_name,agrovoc
 abacá,Musa textilis,Manila hemp,yes,leaves,fibre_crops,,,abaca,c_4
+abyssinian coral tree,Erythrina abyssinica,,yes,wood,wood,,,,
 acacia,Acacia spp.,,no,wood,wood,,,,
 abyssinian cabbage,Brassica carinata,,yes,leaves,vegetables,,,brassica carinata,c_33311
 adzuki bean,Vigna angularis,,yes,seed,pulses,,,adzuki beans,c_8632
+african chewing gum,Azanza garckeana,snot apple,yes,fruit,fruits,,,,
 african eggplant,Solanum macrocarpon,,yes,fruit,vegetables,,,,
+african nightshade,Solanum spp.,,yes,leaves,vegetables,,,,
+african teak,Pterocarpus angolensis,,yes,wood,wood,,,,
 african yam bean,Sphenostylis stenocarpa,,yes,seed,pulses,,,,
 agave,Agave spp.,,yes,leaves,fibre_crops,,,agave,c_176
 akee,Blighia sapida,,yes,fruit,fruits,,,akees,c_8697
@@ -14,6 +18,7 @@ amaranth,Amaranthus sp,,yes,seed; leaves,pseudocereals; vegetables,,,,
 anise,Pimpinella anisum,,yes,seed,spices,,,anise,c_8817
 annual ryegrass,Festuca perennis,,yes,aboveground biomass,fodder_crops,,,,
 apple,Malus domestica,,yes,fruit,fruits,,,apples,c_541
+apple-leaf,Philenoptera violacea,,yes,wood,wood,,,,
 apricot,Prunus armeniaca,,yes,fruit,fruits,,,apricots,c_545
 arabica coffee,Coffea arabica,,yes,seed,stimulants,,,arabica coffee,c_566
 areca nut,Areca catechu,,yes,seed,nuts,,,areca nuts,c_ac0d27db
@@ -37,6 +42,7 @@ bergamot orange,Citrus bergamia,,yes,fruit,fruits,,,bergamot orange,c_9233
 bermudagrass,Cynodon dactylon,,yes,aboveground biomass,fodder_crops,,,,
 berseem clover,Trifolium alexandrium,,yes,aboveground biomass,fodder_crops,,,,
 bilberry,Vaccinium myrtillus,,yes,fruit,fruits,,,bilberries,c_aeec9b59
+bilimbi,Averrhoa bilimbi,,yes,fruit,fruits,,,,
 bitterball,Solanum incanum ,,yes,fruit,vegetables,,,,
 bitter gourd,Momordica charantia,,yes,fruit,fruits,,,,
 black cumin,Nigella sativa,kalonji; black seed,yes,seed,spices,,,,
@@ -46,6 +52,7 @@ black gram,Vigna mungo,,yes,seed,pulses,,,,
 black mustard,Brassica nigra,,yes,seed,spices,,,,
 black salsify,Scorzonera hispanica,,yes,storage roots,vegetables,,,black salsify,c_0f628632
 black walnut,Juglans nigra,,yes,seed,nuts,,,,
+black wattle,Acacia mearnsii,,yes,bark,wood,,,,
 blackberry,Rubus spp,,yes,fruit,fruits,,,blackberries,c_947
 blue agave,Agave tequilana,,yes,leaves,sugar_crops,,,,
 blue lupin,Lupinus angustifolius,,yes,aboveground biomass,green_manures,,,,
@@ -54,14 +61,18 @@ borage,Borago officinalis,,yes,seed,oil_seeds,,,borage seed,c_d2910779
 bottle gourd,Lagenaria siceraria,calabash,yes,fruit,vegetables,,,,
 brachiaria,Brachiaria sp.,,yes,aboveground biomass,fodder_crops,,,,
 brazil nut,Bertholletia excelsa,,yes,seed,nuts,,,brazil nuts,c_9410
+breadfruit,Artocarpus altilis,,yes,fruit,fruits,,,,
+bridelia,Bridelia micrantha,,yes,fruit,fruits,,,,
 broccoli,Brassica oleracea var. italica,,yes,flowers,vegetables,,,broccoli,c_7339
 brown mustard,Brassica juncea,,yes,seed;leaves,spices;vegetables,,,,
 brussels sprouts,Brassica oleracea,,yes,sprouts,vegetables,,,brussels sprouts,c_1127
 buckwheat,Fagopyrum esculentum,,yes,seed,pseudocereals,,,buckwheat,c_9471
 cabbage,Brassica oleracea,,yes,leaves,vegetables,,,cabbages,c_1173
 calamansi,Citrus × microcarpa,calamondin,yes,fruit,fruits,,,calamondins,c_15497
+camel's foot tree,Piliostigma thonningii,,yes,pod,fruits,,,,
 camelina,Camelina sativa,,yes,seed,,,,,
 canary grass,Phalaris canariensis,,yes,,fodder_crops,,,,
+canary melon,Cucumis melo,yellow canary melon,yes,fruit,fruits,,,,
 cantaloupe,Cucumis melo,,yes,fruit,fruits,,,cantaloupes,c_12714
 carambola,Averrhoa carambola,star fruit,yes,fruit,fruits,,,carambolas,c_9605
 cardamom,Elettaria cardamomum;Amomum subulatum,,yes,seed,spices,,,cardamom,c_9620
@@ -128,6 +139,7 @@ dolichos,Dolichos sp,,yes,,,,,,
 dragon fruit,Selenicereus spp.,,yes,fruit,fruits,,,dragon fruits,c_42ce209e
 durian,Durio zibethinus,,yes,fruit,fruits,,,durians,c_10488
 durum wheat,Triticum durum,,yes,grain,cereals,,,,
+east african afrormosia,Pericopsis angolensis,,yes,wood,wood,,,,
 eddo,Colocasia antiquorum),,yes,storage roots,vegetables,,,,
 eggplant,Solanum melongena,,yes,fruit,vegetables,,,eggplants,c_8998
 endive,Cichorium endivia,,yes,leaves,vegetables,,,endives,c_10596
@@ -145,6 +157,13 @@ fig-leaf gourd,Cucurbita ficifolia,,yes,fruit,fruits,,,,
 finger millet,Eleusine coracana,,yes,grain,cereals,,7500,finger millet,c_2904
 firewood,,,no,wood,,,,,
 flax,Linum usitatissimum,,yes,stems,fibre_crops,,,flax,c_2970
+gmelina,Gmelina arborea,white teak,yes,wood,wood,,,,
+golden bean tree,Markhamia obtusifolia,,yes,wood,wood,,,,
+horn-pod tree,Diplorhynchus condylocarpon,,yes,wood,wood,,,,
+indian almond,Terminalia catappa,terminalia almond; tropical almond,yes,seed,nuts,,,,
+indian jujube,Ziziphus mauritiana,ber,yes,fruit,fruits,,,,
+jacaranda,Jacaranda mimosifolia,,yes,whole plant,ornamental,,,,
+java plum,Syzygium cumini,jamun,yes,fruit,fruits,,,,
 linseed,Linum usitatissimum,,yes,seed,oil_seeds,,,flax,c_2970
 flowers,spp,,no,flowers,,,,,
 fonio,Digitaria iburua; Digitaria exilis,,no,grain,,,,,
@@ -228,7 +247,14 @@ lupin,Lupinus sp.,,no,,,,,,
 macadamia nut,Macadamia sp.,,yes,seed,nuts,,,macadamia nuts,c_12296
 mace,Myristica fragrans,,yes,aril,spices,,,mace,c_25484
 malabar spinach,Basella alba,poi; Ceylon spinach,yes,leaves,vegetables,,,,
+malay apple,Syzygium malaccense,,yes,fruit,fruits,,,,
 managu,Solanum scabrum,,yes,leaves,vegetables,,,,
+mobola plum,Parinari curatellifolia,hissing tree,yes,fruit,fruits,,,,
+oyster nut,Telfairia pedata,Zanzibar oil vine,yes,seed,nuts,,,,
+quinine,Cinchona spp.,cinchona,yes,bark,medicinal,,,,
+ridged gourd,Luffa acutangula,angled gourd,yes,fruit,vegetables,,,,
+sand apricot,Landolphia kirkii,Kirk's landolphia,yes,fruit,fruits,,,,
+sausage tree,Kigelia africana,,yes,wood,wood,,,,
 silage maize,Zea mays,,yes,aboveground biomass,fodder_crops,70,85000,maize,c_12332
 forage maize,Zea mays,,yes,aboveground biomass,fodder_crops,70,85000,maize,c_12332
 maize,Zea mays,,yes,grain,cereals,12,25000,maize,c_12332
@@ -368,6 +394,7 @@ sugarcane,Saccharum officinarum,,yes,stems,sugar_crops,,300000,sugar cane,c_7501
 sumac,Rhus sp.,,yes,fruit,spices,,,sumac,c_aa51cda6
 sunflower,Helianthus annuus,,yes,seed,oil_crops,,80000,sunflowers,c_aad037e4
 sunn hemp,Crotalaria juncea,,yes,leaves,fibre_crops,,,sunn hemp,c_7520
+sweet granadilla,Passiflora ligularis,granadilla,yes,fruit,fruits,,,,
 sweetpotato,Ipomoea batatas,,yes,storage roots,root_tuber,,100000,sweet potatoes,c_14729
 switch grass,Panicum virgatum,,yes,aboveground biomass,fodder,,,,
 tall fescue,Lolium arundinaceum ,,yes,aboveground biomass,fodder,,,,
@@ -389,6 +416,7 @@ tomatillo,Physalis philadelphica; Physalis ixocarpa,Mexican husk tomato,yes,frui
 tree nursery,spp,,no,whole plant,ornamental,,,,
 triticale,×Triticosecale,,yes,grain,cereals,,12000,triticales,c_7949
 tritordeum,×Tritordeum,,yes,grain,cereals,,12000,,
+tulsi,Ocimum tenuiflorum,sacred basil; holy basil,yes,leaves,medicinal,,,,
 tumeric,Curcuma longa,,yes,rhizome,spices,,,,
 tung tree,Vernicia fordii,,yes,seed,oil_crops,,,tung tree,c_253
 turnip,Brassica rapa,,yes,root; leaves,vegetables,,,turnips,c_8019
@@ -397,13 +425,17 @@ urd bean,Vigna mungo,,yes,seed,pulses,,,urd beans,c_8089
 vanilla,Vanilla planifolia,,yes,fruit,spices,,,vanilla,c_15126
 vegetable,spp,,no,,vegetables,,,,
 velvet bean,Mucuna pruriens,,yes,aboveground biomass; seed,green manure; medicinal,,,velvet bean,c_4971
+velvet bush willow,Combretum molle,velvet leaf willow,yes,wood,wood,,,,
 vetch,Vicia spp,,yes,aboveground biomass,green_manures; fodder_crops,,,vetches,c_8214
+vogel's tephrosia,Tephrosia vogelii,,yes,aboveground biomass,green_manures,,,,
 walnut,Juglans regia,,yes,seed,nuts,,,walnuts,c_15254
 water spinach,Ipomoea aquatica,kangkong,yes,leaves,vegetables,,,,
+waterberry,Syzygium guineense,woodland waterberry,yes,fruit,fruits,,,,
 watercress,Nasturtium officinale,,yes,leaves,vegetables,,,watercress,c_15275
 waterleaf,Talinum fruticosum,,yes,leaves,vegetables,,,,
 watermelon,Citrullus lanatus,,yes,fruit,fruits,,,watermelons,c_15277
 wheat,Triticum aestivum,,yes,grain,cereals,,19000,wheat,c_8373
+white acacia,Faidherbia albida,apple-ring acacia,yes,wood,wood,,,,
 white clover,Trifolium repens,,yes,aboveground biomass,green_manures,,,,
 white currant,Ribes rubrum,,yes,fruit,fruits,,,white currants,c_8379
 white fonio,Digitaria exilis,,yes,grain,cereals,,,,
@@ -438,7 +470,7 @@ savory,Satureja spp.,,yes,leaves,culinary_herbs,,,,
 three leaved yam,Dioscorea dumetorum,trifoliate yam,yes,tubers,root_tuber,,,,
 bitter kola,Garcinia kola,,yes,seed,nuts,,,,
 african mango,Irvingia gabonensis,bush mango; agbono; ogbono,yes,seed,nuts,,,,
-locust bean,Parkia biglobosa,african locust bean; dawadawa,yes,seed,pulses,,,,
+african locust bean,Parkia biglobosa,locust bean; néré; dawadawa,yes,seed,pulses,,,,
 oil bean,Pentaclethra macrophylla,african oil bean,yes,seed,oil_seeds,,,,
 gum arabic,Senegalia senegal,Acacia senegal,yes,none,industrial_crops,,,,
 baobab,Adansonia digitata,kuka,yes,leaves,vegetables,,,,
