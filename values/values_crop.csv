@@ -104,6 +104,7 @@ chinese cabbage,Brassica rapa,,yes,leaves,,,,,
 chinese spinach,spp,,no,leaves,,,,,
 chinotto,Citrus myrtifolia,,yes,fruit,fruits,,,chinotto,c_66133b33
 chives,Allium schoenoprasum,,yes,leaves,vegetables,,,chives,c_9813
+chocolate berry,Vitex payos,black plum,yes,fruit,fruits,,,,
 cinnamon,Cinnamomum verum,,yes,stems,spices,,,cinnamon,c_9862
 citrange,Citrus sp.,,yes,fruit,fruits,,,citranges,c_1629
 citron,Citrus medica,,yes,fruit,fruits,,,citrons,c_1632
@@ -246,11 +247,15 @@ lucuma,Lucuma bifera,,yes,fruit,fruits,,,lucumas,c_4456
 lupin,Lupinus sp.,,no,,,,,,
 macadamia nut,Macadamia sp.,,yes,seed,nuts,,,macadamia nuts,c_12296
 mace,Myristica fragrans,,yes,aril,spices,,,mace,c_25484
+mahua,Madhuca longifolia,,yes,flowers; seed,oil_seeds,,,,
 malabar spinach,Basella alba,poi; Ceylon spinach,yes,leaves,vegetables,,,,
 malay apple,Syzygium malaccense,,yes,fruit,fruits,,,,
 managu,Solanum scabrum,,yes,leaves,vegetables,,,,
 mobola plum,Parinari curatellifolia,hissing tree,yes,fruit,fruits,,,,
+okra leaves,Abelmoschus esculentus,,yes,leaves,vegetables,,,,
 oyster nut,Telfairia pedata,Zanzibar oil vine,yes,seed,nuts,,,,
+popcorn,Zea mays var. everta,,yes,grain,cereals,,,,
+pumpkin leaves,Cucurbita spp.,,yes,leaves,vegetables,,,,
 quinine,Cinchona spp.,cinchona,yes,bark,medicinal,,,,
 ridged gourd,Luffa acutangula,angled gourd,yes,fruit,vegetables,,,,
 sand apricot,Landolphia kirkii,Kirk's landolphia,yes,fruit,fruits,,,,
@@ -442,6 +447,8 @@ white fonio,Digitaria exilis,,yes,grain,cereals,,,,
 white lupin,Lupinus albus,,yes,seed,pulses,,,,
 white mustard,Sinapis alba,,yes,seed; aboveground biomass,spices;green_manures,,,,
 white sapote,Casimiroa edulis,,yes,fruit,fruits,,,,
+whitethorn acacia,Senegalia polyacantha subsp. campylacantha,white thorn acacia; white thorn,yes,wood,wood,,,,
+wild seringa,Burkea africana,,yes,wood,wood,,,,
 winter melon,Benincasa hispida,,yes,fruit,fruits,,,winter melons,c_acf09bff
 winter squash,Cucurbita moschata,,yes,fruit,,,,,
 yam,Dioscorea cayenensis subsp. rotundata,white yam,yes,tubers,root_tuber,,60000,yams,c_8478
