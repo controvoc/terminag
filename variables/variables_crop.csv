@@ -38,6 +38,7 @@ fwy_leaves,numeric,kg/ha,,no,0,20000,Fresh-matter yield biomass of leaves per ha
 fwy_storage,numeric,kg/ha,,no,0,50000,Fresh-matter yield biomass of storage organs per ha,,
 fwy_total,numeric,kg/ha,,no,0,100000,Fresh-matter yield total biomass per ha,,
 fwy_residue,numeric,kg/ha,,no,0,100000,Fresh-matter yield residue biomass per ha,,
+fwy_cobs,numeric,kg/ha,,no,0,50000,Fresh-matter yield of harvested maize cobs per ha,,
 y_roots,numeric,kg/ha,,no,0,5000,yield biomass of fine roots per ha (not specified if fresh or dry),,
 y_stems,numeric,kg/ha,,no,0,21000,yield biomass of stems per ha  (not specified if fresh or dry),,
 y_leaves,numeric,kg/ha,,no,0,20000,yield biomass of leaves per ha  (not specified if fresh or dry),,

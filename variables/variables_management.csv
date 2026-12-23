@@ -8,6 +8,7 @@ fertilizer_type,character,,fertilizer_type,yes,,,Name of inorganic fertilizer us
 fertilizer_date,date,,,yes,,,"Date(s) of inorganic fertilizer applications. Possibly followed by ""(product; amount)""",,AGRO_00010143
 fertilizer_dap,character,,,yes,-30,150,"Inorganic fertilizer applications in ""days after planting"". Possibly followed by ""(product; amount)""",,AGRO_00010143
 fertilizer_amount,numeric,kg/ha,,no,0,1000,Total amount of inorganic fertilizer applied,,
+fertilizer_times,integer,,,no,0,20,number of fertilizer applications,,
 fertilization_method,character,,,no,,,Fertilizer application method,,
 N_fertilizer,numeric,kg/ha,,no,0,600,N applied in inorganic fertilizer,,AGRO_00000158
 N_splits,integer,,,no,0,5,Number of splits in the N_fertilizer application,,
@@ -48,7 +49,7 @@ node_count,numeric,,,no,,,Number of Rhizobium nodes per plant,,
 biochar,numeric,kg/ha,,no,,,"Amount of biochar applied	",,
 irrigated,logical,,,no,,,Was the plot irrigated?,,AGRO_00000006
 irrigation_source,character,,irrigation_source,yes,,,the source of irrigation water,,AGRO_00000009
-irrigation_method,character,,irrigation,no,,,the irrigation method,,AGRO_00000054
+irrigation_method,character,,irrigation,yes,,,the irrigation method,,AGRO_00000054
 irrigation_number,integer,,,no,0,50,How many times was the crop irrigated?,,AGRO_00010015
 irrigation_amount,numeric,mm,,no,0,2000,The total irrigation amount applied to the crop,,AGRO_00000010
 irrigation_fulfillment,character,,,no,,,The degree to which irrigation needs were fulfilled,,

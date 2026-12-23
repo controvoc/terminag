@@ -305,7 +305,7 @@ proso millet,Panicum miliaceum,,yes,grain,,,,,
 pulse,spp,,no,seed,pulses,,,,
 pomelo,Citrus maxima,,yes,fruit,fruits,,,pummelos,c_6367
 pumpkin,Cucurbita spp.,,yes,fruit; seed,vegetables,,,pumpkins,c_6369
-purple yam,Dioscorea alata,ube,yes,tubers,root_tuber,,60000,yams,c_8478
+purple yam,Dioscorea alata,ube; water yam,yes,tubers,root_tuber,,60000,yams,c_8478
 pyrethrum,Tanacetum cinerariifolium,,yes,flowers,,,,,
 quince,Cydonia oblonga,,yes,fruit,fruits,,,quinces,c_13714
 quinoa,Chenopodium quinoa,,yes,seed,pseudocereals,,,quinoa,c_13716
@@ -433,3 +433,17 @@ guatemala grass,Tripsacum andersonii,,yes,aboveground biomass,fodder_crops,,,,
 rhodes grass,Chloris gayana,,yes,aboveground biomass,fodder_crops,,,,
 galip,Canarium indicum,galip nut,yes,seed,nuts,,,,
 sago,Metroxylon sagu,sago palm,yes,stems,other,,,,
+frafra potato,Coleus rotundifolius,Plectranthus rotundifolius; hausa potato,yes,tubers,root_tuber,,,,
+garden cress,Lepidium sativum,,yes,leaves,vegetables,,,,
+savory,Satureja spp.,,yes,leaves,culinary_herbs,,,,
+three leaved yam,Dioscorea dumetorum,trifoliate yam,yes,tubers,root_tuber,,,,
+bitter kola,Garcinia kola,,yes,seed,nuts,,,,
+african mango,Irvingia gabonensis,bush mango; agbono; ogbono,yes,seed,nuts,,,,
+locust bean,Parkia biglobosa,african locust bean; dawadawa,yes,seed,pulses,,,,
+oil bean,Pentaclethra macrophylla,african oil bean,yes,seed,oil_seeds,,,,
+gum arabic,Senegalia senegal,Acacia senegal,yes,none,industrial_crops,,,,
+baobab,Adansonia digitata,kuka,yes,leaves,vegetables,,,,
+african jointfir,Gnetum africanum,eru; okazi; wild spinach,yes,leaves,vegetables,,,,
+livingstone potato,Coleus dazo,rizga,yes,tubers,root_tuber,,,,
+grains of paradise,Aframomum melegueta,alligator pepper; atare; melegueta pepper,yes,seed,spices,,,,
+west african black pepper,Piper guineense,ashanti pepper; benin pepper; iyere,yes,seed,spices,,,,

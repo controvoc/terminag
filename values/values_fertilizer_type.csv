@@ -122,7 +122,7 @@ Sodium molybdate,Sodium molybdate,Na2MoO4. 2H2O,,,,,,,,,,,,
 Sodium nitrate (nitrate of soda),Sodium nitrate (nitrate of soda),NaNO3,16,0,0,0,,0,,,0,,,
 Solubor,Solubor,Na2B4O7,,,,,20,,,,,,,
 SOP,Potassium sulfate,K2SO4,0,0,41.5,18,0,0,0,0,0,0,0,CHEBI_32036
-SR_urea,Slow-release urea,,46,0,0,0,0,0,0,0,0,0,0,CHEBI_16199
+SR-urea,Slow-release urea,,46,0,0,0,0,0,0,0,0,0,0,CHEBI_16199
 SSP,Superphosphate (single),Ca(H2PO4)2. x H2O + CaSO4,0,8.74,0,12,0,0,0,0,0,0,0,AGRO_00002064
 Sulfuric acid,Sulfuric acid,H2SO4,0,0,0,23,,0,,,0,,,
 SuperNitro,"various products, N content approximate",mixture,30,0,0,0,0,0,0,0,0,0,0,
