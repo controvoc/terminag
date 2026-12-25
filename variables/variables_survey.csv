@@ -69,3 +69,8 @@ hired_labour,logical,,,no,,,Were workers from outside the household hired for fa
 n_fields,integer,,,no,0,,number of individual fields cultivated by the household,,
 years_fallow,numeric,year,,no,0,,number of years cropland is left fallow,,
 percentage_sold,numeric,%,,no,0,100,percentage of crop harvest sold,,
+rating_labour,character,,,no,,,farmer rating of the plot for the labour required,"relative to the own plot of the farmer or another reference; e.g. better, same, or worse",
+rating_weeds,character,,,no,,,farmer rating of the plot for weediness,"relative to the own plot of the farmer or another reference; e.g. better, same, or worse",
+rating_pests,character,,,no,,,farmer rating of the plot for pests and diseases,"relative to the own plot of the farmer or another reference; e.g. better, same, or worse",
+rating_yield,character,,,no,,,farmer rating of the plot for yield,"relative to the own plot of the farmer or another reference; e.g. better, same, or worse",
+rating_overall,character,,,no,,,overall farmer rating of the plot,"relative to the own plot of the farmer or another reference; e.g. better, same, or worse",

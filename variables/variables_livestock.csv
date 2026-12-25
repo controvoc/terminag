@@ -1,6 +1,7 @@
 name,type,unit,vocabulary,multiple_allowed,valid_min,valid_max,description,notes,obo
 animal,character,,animal,yes,,,The livestoc type,,
 heads,numeric,,,no,0,,How many of this type,,
+breed_type,character,,,no,,,"type of breed (e.g. local, improved)",,
 TLU,numeric,,,no,,,Tropical Livestock Units,,
 pastoral,logical,,,no,,,Are these animals primarily in a pastoral system?,,
 purpose,character,,,yes,,,What is the purpose of these animals?,,

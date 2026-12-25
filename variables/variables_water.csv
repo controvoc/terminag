@@ -15,6 +15,7 @@ pump_power,numeric,kW,,no,0,500,rated power of the irrigation pump,1 hp = 0.746 
 pump_hours,numeric,hours,,no,0,8760,hours the pump was operated for this field over the season,,
 field_water_depth,numeric,cm,,no,-100,50,water level in the field relative to the soil surface; negative values are below the surface,e.g. measured with a field water tube under alternate wetting and drying,
 waterlogging,logical,,,no,,,Was the field waterlogged at some point during the season?,,
+waterlogging_severity,character,,,no,,,how severe was the damage from waterlogging?,character severity rating; use waterlogging (logical) for presence/absence,
 ETa,numeric,mm,,no,0,2500,actual evapotranspiration of the crop between planting and harvest,report how it was obtained in ETa_method,
 ETa_method,character,,,no,,,"method used to obtain ETa, e.g. soil water balance, lysimeter, eddy covariance, or remote sensing such as WaPOR",,
 ETc,numeric,mm,,no,0,2500,crop evapotranspiration under standard conditions (ETo x Kc) between planting and harvest,ETo in the weather group is daily,

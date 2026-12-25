@@ -40,6 +40,7 @@ gypsum,numeric,kg/ha,,no,0,10000,gypsum applied,,
 OM_used,logical,,,no,,,Organic fertilizer applied,,AGRO_00002039
 OM_type,character,,OM,yes,,,Type of organic fertilzer applied,,AGRO_00002039
 OM_amount,numeric,kg/ha,,no,0,,Amount of organic fertilizer applied,,AGRO_00010008
+OM_date,date,,,yes,,,"Date(s) of organic fertilizer application in ""yyyy-mm-dd"", ""yyyy-mm"", or ""yyyy"" format; separated by "";""",,
 soil_amendment_type,character,,,yes,,,,,
 soil_amendment,numeric,kg/ha,,no,0,,,,
 inoculated,logical,,,no,,,Was the field inoculated (with Rhizobium),,
@@ -70,6 +71,7 @@ seed_density,numeric,plants/ha,,no,500,3100000,Number of plants per ha that were
 seed_rate,numeric,kg/ha,,no,0,3000,Mass of the seeds sown per hectare,,AGRO_00000202
 seed_source,character,,,no,,,source of the seed used,,
 seed_treatment,character,,,no,,,chemical or biological products applied to the seed,,
+pesticide_used,logical,,,no,,,was a pesticide used?,"use insecticide_used, herbicide_used, or fungicide_used if the type of pesticide is known",
 herbicide_used,logical,,,no,,,was a herbicide used?,,
 herbicide_product,character,,herbicides,yes,,,name(s) of the active ingredient of the herbicide,,
 herbicide_timing,character,,,no,-30,200,days after (or before) planting on which herbicide was used, multiple applications separated by ,

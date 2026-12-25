@@ -115,6 +115,9 @@ bean fly,Ophiomyia phaseoli,common bean; legumes,bean stem maggot
 pod borer,Maruca vitrata,legumes,
 pod sucker,Riptortus dentipes,legumes,pod sucking bug
 blister beetle,Mylabris spp.,legumes; many,flower beetle
+bean beetle,,common bean; legumes,unspecified beetle on beans
+bean weevil,Acanthoscelides obtectus,common bean,storage pest
+flower beetle,,legumes; many,unspecified beetle on flowers; see blister beetle
 grasshopper,Acrididae,many,
 locust,Acrididae,many,
 weevil,Curculionidae,many,unspecified weevil
