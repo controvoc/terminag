@@ -78,6 +78,7 @@ herbicide_timing,character,,,no,-30,200,days after (or before) planting on which
 herbicide_times,integer,,,no,0,5,number of herbicide applications,,
 herbicide_dates,date,,,yes,,,"herbicide application dates in ""yyyy-mm-dd"", ""yyyy-mm"", or ""yyyy"" format; separated by ""; """,,
 herbicide_amount,numeric,kg (ai) / ha,,no,0,100,how much herbicide was used?,,AGRO_00000662
+herbicide_product_dose,character,g or ml (product) / ha,,yes,,,rate of the formulated herbicide product where the concentration of the active ingredient is not known; in the order of herbicide_product and separated by semicolons,,
 herbicide_implement,character,,implement,no,,,the implement (machine) used,,
 weeding_done,logical,,,no,,,was the crop weeded?,,
 weeding_method,character,,,yes,,,Weeding method used,,

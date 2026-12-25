@@ -115,6 +115,7 @@ season_constraint,character,,,no,,,"a constraint that occurred in this particula
 weed_species,character,,,no,,,weed species names ,,
 weed_density,numeric,plants/ha,,no,0,,number of weed plants per ha,,
 weed_biomass,numeric,kg/ha,,no,0,100000,Fresh weight weeds biomass,,
+dmy_weeds,numeric,kg/ha,,no,0,100000,Dry-matter yield weeds biomass per ha,,
 weed_severity,character,,,no,,,how severe was the competition from weeds?,,
 weed_cover,numeric,%,,no,,,% weed cover,,
 weed_species_cover,numeric,%,,no,0,100,% cover of an individual weed species; must be accompanied by weed_species (typically in a long table),,
