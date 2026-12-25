@@ -52,6 +52,7 @@ yield_dry,numeric,kg/ha,,no,0,130000,"Biomass of the main harvestable parts at m
 yield_moisture,numeric,%,,no,0,90,Moisture content of the reported yield (0 is dry weight),,
 yield_isfresh,logical,,,no,,,Is the reported yield fresh weight (perhaps with unknown moisture content?),,
 yield_marketable,numeric,kg/ha,,no,0,150000,"Fresh weight marketable (e.g. large enough tubers) biomass of the main harvestable parts at maturity, per ha",,AGRO_00000176 
+yield_farmer,numeric,kg/ha,,no,0,150000,"Crop yield as reported or estimated by the farmer, if ""yield"" holds a measured value",,
 roots_moisture,numeric,%,,no,0,90,Moisture content,,
 stems_moisture,numeric,%,,no,0,90,Moisture content,,
 leaves_moisture,numeric,%,,no,0,90,Moisture content,,
